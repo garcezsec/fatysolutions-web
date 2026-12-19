@@ -1,0 +1,24 @@
+{
+  "name": "faty-solutions-site",
+  "version": "1.0.0",
+  "description": "Site institucional da Faty Solutions",
+  "private": true,
+  "scripts": {
+    "dev": "python -m http.server 8000 || php -S localhost:8000",
+    "lint:html": "echo 'Validando HTML...' && node -e \"const fs=require('fs'); const html=fs.readFileSync('index.html','utf8'); console.log(html.includes('<!doctype html>') ? '✓ HTML OK' : '✗ Erro no HTML');\"",
+    "lint:css": "echo 'CSS externo - use um linter online ou extensão VSCode'",
+    "lint:js": "echo 'JS externo - use ESLint ou extensão VSCode'",
+    "validate": "node -e \"const fs=require('fs'); try { JSON.parse(fs.readFileSync('vercel.json','utf8')); console.log('✓ vercel.json OK'); } catch(e) { console.error('✗ vercel.json inválido'); process.exit(1); }\"",
+    "deploy:vercel": "vercel --prod",
+    "deploy:netlify": "netlify deploy --prod",
+    "build": "echo 'Site estático - sem build necessário'"
+  },
+  "keywords": [
+    "website",
+    "institucional",
+    "static-site",
+    "landing-page"
+  ],
+  "author": "Faty Solutions",
+  "license": "UNLICENSED"
+}
